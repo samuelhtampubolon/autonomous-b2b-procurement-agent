@@ -12,4 +12,4 @@ bcrypt>=4.1.0,<6.0.0           # direct bcrypt (passlib is unmaintained and brea
 streamlit>=1.50.0,<2.0.0
 plotly>=5.24.0,<6.0.0
 requests>=2.32.4,<3.0.0        # >=2.32.4 fixes CVE-2024-47081 (.netrc credential leak)
-httpx>=0.27.0,<0.29.0          # used by FastAPI TestClient in `run_local.py --check`
+httpx>=0.27.0,<0.30.0          # used by FastAPI TestClient in `run_local.py --check`
